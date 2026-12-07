@@ -1,165 +1,165 @@
 {
- "fecha": "2026-11-23",
+ "fecha": "2026-12-07",
  "fuente": "Cardmarket vía TCGdex (api.tcgdex.net)",
  "unidad": "EUR",
  "nota": "Precio del mercado europeo; Cardmarket no separa por idioma de la carta.",
  "cartas": {
   "sv06.5-009": {
-   "tendencia": 0.04,
+   "tendencia": 0.07,
    "bajo": 0.02,
-   "medio30": 0.04,
-   "actualizado": "2026-11-29T16:33:32.274Z",
+   "medio30": 0.06,
+   "actualizado": "2026-12-07T15:42:06.841Z",
    "variantes": {
     "normal": {
-     "tendencia": 0.04,
+     "tendencia": 0.07,
      "bajo": 0.02
     },
     "reverse": {
-     "tendencia": 0.04,
+     "tendencia": 0.07,
      "bajo": 0.02
     }
    }
   },
   "me03-014": {
-   "tendencia": 0.03,
+   "tendencia": 0.04,
    "bajo": 0.02,
    "medio30": 0.03,
-   "actualizado": "2026-11-29T16:33:32.247Z",
+   "actualizado": "2026-12-07T15:42:06.841Z",
    "variantes": {
     "normal": {
-     "tendencia": 0.03,
+     "tendencia": 0.04,
      "bajo": 0.02
     },
     "reverse": {
-     "tendencia": 0.03,
+     "tendencia": 0.04,
      "bajo": 0.02
     }
    }
   },
   "swsh9-019": {
-   "tendencia": 0.06,
+   "tendencia": 0.09,
    "bajo": 0.02,
    "medio30": 0.05,
-   "actualizado": "2026-11-30T16:33:32.027Z",
+   "actualizado": "2026-12-07T15:42:06.841Z",
    "variantes": {
     "normal": {
-     "tendencia": 0.06,
+     "tendencia": 0.09,
      "bajo": 0.02
     },
     "reverse": {
-     "tendencia": 0.06,
+     "tendencia": 0.09,
      "bajo": 0.02
     }
    }
   },
   "mep-024": {
-   "tendencia": 14.34,
-   "bajo": 8.95,
-   "medio30": 15.97,
-   "actualizado": "2026-11-29T16:33:32.288Z",
+   "tendencia": 12.33,
+   "bajo": 7.34,
+   "medio30": 14.27,
+   "actualizado": "2026-12-07T15:42:06.841Z",
    "variantes": {
     "holo": {
-     "tendencia": 14.34,
-     "bajo": 8.95
+     "tendencia": 12.33,
+     "bajo": 7.34
     }
    }
   },
   "sv06.5-026": {
-   "tendencia": 0.04,
+   "tendencia": 0.07,
    "bajo": 0.02,
-   "medio30": 0.03,
-   "actualizado": "2026-11-30T16:33:32.027Z",
+   "medio30": 0.05,
+   "actualizado": "2026-12-07T15:42:06.843Z",
    "variantes": {
     "normal": {
-     "tendencia": 0.04,
+     "tendencia": 0.07,
      "bajo": 0.02
     },
     "reverse": {
-     "tendencia": 0.04,
+     "tendencia": 0.07,
      "bajo": 0.02
     }
    }
   },
   "30th-c-030": {
-   "tendencia": 70.89,
-   "bajo": 55,
-   "medio30": 75.36,
-   "actualizado": "2026-11-30T16:33:32.042Z",
+   "tendencia": 68.79,
+   "bajo": 57.5,
+   "medio30": 74.41,
+   "actualizado": "2026-12-07T15:42:06.841Z",
    "variantes": {
     "holo": {
-     "tendencia": 70.89,
-     "bajo": 55
+     "tendencia": 68.79,
+     "bajo": 57.5
     }
    }
   },
   "swsh10-036": {
-   "tendencia": 0.07,
+   "tendencia": 0.09,
    "bajo": 0.02,
-   "medio30": 0.06,
-   "actualizado": "2026-11-29T16:33:32.214Z",
+   "medio30": 0.07,
+   "actualizado": "2026-12-07T15:42:06.841Z",
    "variantes": {
     "normal": {
-     "tendencia": 0.07,
+     "tendencia": 0.09,
      "bajo": 0.02
     },
     "reverse": {
-     "tendencia": 0.07,
+     "tendencia": 0.09,
      "bajo": 0.02
     }
    }
   },
   "30th-040": {
-   "tendencia": 1.22,
-   "bajo": 0.05,
-   "medio30": 1.36,
-   "actualizado": "2026-11-30T16:33:32.027Z",
+   "tendencia": 1.34,
+   "bajo": 0.07,
+   "medio30": 1.24,
+   "actualizado": "2026-12-07T15:42:06.841Z",
    "variantes": {
     "holo": {
-     "tendencia": 1.22,
-     "bajo": 0.05
+     "tendencia": 1.34,
+     "bajo": 0.07
+    }
+   }
+  },
+  "sv05-043": {
+   "tendencia": 0.11,
+   "bajo": 0.02,
+   "medio30": 0.07,
+   "actualizado": "2026-12-07T15:42:06.841Z",
+   "variantes": {
+    "normal": {
+     "tendencia": 0.11,
+     "bajo": 0.02
+    },
+    "reverse": {
+     "tendencia": 0.11,
+     "bajo": 0.02
     }
    }
   },
   "sv01-043": {
-   "tendencia": 0.15,
+   "tendencia": 0.16,
    "bajo": 0.02,
    "medio30": 0.17,
-   "actualizado": "2026-11-30T16:33:32.042Z"
-  },
-  "sv05-043": {
-   "tendencia": 0.05,
-   "bajo": 0.02,
-   "medio30": 0.06,
-   "actualizado": "2026-11-30T16:33:32.027Z",
-   "variantes": {
-    "normal": {
-     "tendencia": 0.05,
-     "bajo": 0.02
-    },
-    "reverse": {
-     "tendencia": 0.05,
-     "bajo": 0.02
-    }
-   }
+   "actualizado": "2026-12-07T15:42:06.841Z"
   },
   "sv01-048": {
-   "tendencia": 0.03,
+   "tendencia": 0.06,
    "bajo": 0.02,
    "medio30": 0.05,
-   "actualizado": "2026-11-29T16:33:32.214Z"
+   "actualizado": "2026-12-07T15:42:06.844Z"
   },
   "swsh12-055": {
-   "tendencia": 0.07,
+   "tendencia": 0.08,
    "bajo": 0.02,
    "medio30": 0.05,
-   "actualizado": "2026-11-29T16:33:32.288Z",
+   "actualizado": "2026-12-07T15:42:06.843Z",
    "variantes": {
     "normal": {
-     "tendencia": 0.07,
+     "tendencia": 0.08,
      "bajo": 0.02
     },
     "reverse": {
-     "tendencia": 0.07,
+     "tendencia": 0.08,
      "bajo": 0.02
     }
    }
@@ -168,13 +168,23 @@
    "tendencia": 0.03,
    "bajo": 0.02,
    "medio30": 0.04,
-   "actualizado": "2026-11-30T16:33:32.027Z"
+   "actualizado": "2026-12-07T15:42:06.843Z",
+   "variantes": {
+    "normal": {
+     "tendencia": 0.03,
+     "bajo": 0.02
+    },
+    "reverse": {
+     "tendencia": 0.03,
+     "bajo": 0.02
+    }
+   }
   },
   "swsh12-061": {
    "tendencia": 0.08,
    "bajo": 0.02,
    "medio30": 0.07,
-   "actualizado": "2026-11-30T16:33:32.027Z",
+   "actualizado": "2026-12-07T15:42:06.857Z",
    "variantes": {
     "normal": {
      "tendencia": 0.08,
@@ -187,17 +197,17 @@
    }
   },
   "sv04-062": {
-   "tendencia": 0.03,
+   "tendencia": 0.05,
    "bajo": 0.02,
    "medio30": 0.04,
-   "actualizado": "2026-11-29T16:33:32.244Z",
+   "actualizado": "2026-12-07T15:42:06.893Z",
    "variantes": {
     "normal": {
-     "tendencia": 0.03,
+     "tendencia": 0.05,
      "bajo": 0.02
     },
     "reverse": {
-     "tendencia": 0.03,
+     "tendencia": 0.05,
      "bajo": 0.02
     }
    }
@@ -206,7 +216,7 @@
    "tendencia": 0.03,
    "bajo": 0.02,
    "medio30": 0.03,
-   "actualizado": "2026-11-29T16:33:32.244Z",
+   "actualizado": "2026-12-07T15:42:06.841Z",
    "variantes": {
     "normal": {
      "tendencia": 0.03,
@@ -219,141 +229,141 @@
    }
   },
   "me02-074": {
-   "tendencia": 0.02,
+   "tendencia": 0.03,
    "bajo": 0.02,
    "medio30": 0.02,
-   "actualizado": "2026-11-29T16:33:32.288Z",
+   "actualizado": "2026-12-07T15:42:06.893Z",
    "variantes": {
     "normal": {
-     "tendencia": 0.02,
+     "tendencia": 0.03,
      "bajo": 0.02
     },
     "reverse": {
-     "tendencia": 0.02,
+     "tendencia": 0.03,
      "bajo": 0.02
     }
    }
   },
   "swsh12-080": {
-   "tendencia": 0.07,
+   "tendencia": 0.1,
    "bajo": 0.02,
    "medio30": 0.07,
-   "actualizado": "2026-11-29T16:33:32.244Z",
+   "actualizado": "2026-12-07T15:42:06.841Z",
    "variantes": {
     "normal": {
-     "tendencia": 0.07,
+     "tendencia": 0.1,
      "bajo": 0.02
     },
     "reverse": {
-     "tendencia": 0.07,
+     "tendencia": 0.1,
      "bajo": 0.02
     }
    }
   },
   "swsh9-081": {
-   "tendencia": 0.04,
+   "tendencia": 0.05,
    "bajo": 0.02,
    "medio30": 0.04,
-   "actualizado": "2026-11-29T16:33:32.288Z",
+   "actualizado": "2026-12-07T15:42:06.841Z",
    "variantes": {
     "normal": {
-     "tendencia": 0.04,
+     "tendencia": 0.05,
      "bajo": 0.02
     },
     "reverse": {
-     "tendencia": 0.04,
+     "tendencia": 0.05,
      "bajo": 0.02
     }
    }
   },
   "sv06-083": {
-   "tendencia": 0.04,
+   "tendencia": 0.06,
    "bajo": 0.02,
    "medio30": 0.05,
-   "actualizado": "2026-11-29T16:33:32.244Z",
+   "actualizado": "2026-12-07T15:42:06.841Z",
    "variantes": {
     "normal": {
-     "tendencia": 0.04,
+     "tendencia": 0.06,
      "bajo": 0.02
     },
     "reverse": {
-     "tendencia": 0.04,
+     "tendencia": 0.06,
      "bajo": 0.02
     }
    }
   },
   "sv10.5b-105": {
-   "tendencia": 112.33,
+   "tendencia": 148.71,
    "bajo": 99.9,
-   "medio30": 334.04,
-   "actualizado": "2026-11-30T16:33:32.042Z",
+   "medio30": 254.7,
+   "actualizado": "2026-12-07T15:42:06.843Z",
    "variantes": {
     "holo": {
-     "tendencia": 112.33,
+     "tendencia": 148.71,
      "bajo": 99.9
     }
    }
   },
   "swsh10-112": {
-   "tendencia": 0.09,
+   "tendencia": 0.08,
    "bajo": 0.02,
    "medio30": 0.07,
-   "actualizado": "2026-11-29T16:33:32.244Z",
+   "actualizado": "2026-12-07T15:42:06.844Z",
    "variantes": {
     "normal": {
-     "tendencia": 0.09,
+     "tendencia": 0.08,
      "bajo": 0.02
     },
     "reverse": {
-     "tendencia": 0.09,
+     "tendencia": 0.08,
      "bajo": 0.02
     }
    }
   },
   "sv04-113": {
-   "tendencia": 0.04,
+   "tendencia": 0.05,
    "bajo": 0.02,
    "medio30": 0.05,
-   "actualizado": "2026-11-30T16:33:32.042Z",
+   "actualizado": "2026-12-07T15:42:06.893Z",
    "variantes": {
     "normal": {
-     "tendencia": 0.04,
+     "tendencia": 0.05,
      "bajo": 0.02
     },
     "reverse": {
-     "tendencia": 0.04,
+     "tendencia": 0.05,
      "bajo": 0.02
     }
    }
   },
   "swsh11-113": {
-   "tendencia": 0.12,
+   "tendencia": 0.14,
    "bajo": 0.02,
    "medio30": 0.15,
-   "actualizado": "2026-11-30T16:33:32.042Z",
+   "actualizado": "2026-12-07T15:42:06.845Z",
    "variantes": {
     "normal": {
-     "tendencia": 0.12,
+     "tendencia": 0.14,
      "bajo": 0.02
     },
     "reverse": {
-     "tendencia": 0.12,
+     "tendencia": 0.14,
      "bajo": 0.02
     }
    }
   },
   "sv03.5-142": {
-   "tendencia": 0.34,
+   "tendencia": 0.37,
    "bajo": 0.02,
-   "medio30": 0.32,
-   "actualizado": "2026-11-29T16:33:32.244Z",
+   "medio30": 0.35,
+   "actualizado": "2026-12-07T15:42:06.845Z",
    "variantes": {
     "holo": {
-     "tendencia": 0.34,
+     "tendencia": 0.37,
      "bajo": 0.02
     },
     "reverse": {
-     "tendencia": 0.34,
+     "tendencia": 0.37,
      "bajo": 0.02
     }
    }
@@ -362,7 +372,7 @@
    "tendencia": 0.08,
    "bajo": 0.02,
    "medio30": 0.05,
-   "actualizado": "2026-11-29T16:33:32.244Z",
+   "actualizado": "2026-12-07T15:42:06.893Z",
    "variantes": {
     "normal": {
      "tendencia": 0.08,
@@ -378,7 +388,7 @@
    "tendencia": 0.05,
    "bajo": 0.02,
    "medio30": 0.05,
-   "actualizado": "2026-11-30T16:33:32.017Z",
+   "actualizado": "2026-12-07T15:42:06.843Z",
    "variantes": {
     "normal": {
      "tendencia": 0.05,
@@ -391,10 +401,10 @@
    }
   },
   "svp-159": {
-   "tendencia": 10.47,
-   "bajo": 8.98,
-   "medio30": 12.91,
-   "actualizado": "2026-11-30T16:33:32.017Z",
+   "tendencia": 12.02,
+   "bajo": 8.5,
+   "medio30": 12.39,
+   "actualizado": "2026-12-07T15:42:06.845Z",
    "variantes": {
     "holo": {
      "tendencia": 0.02,
@@ -403,50 +413,50 @@
    }
   },
   "sv08.5-162": {
-   "tendencia": 178.84,
-   "bajo": 84.9,
-   "medio30": 170.66,
-   "actualizado": "2026-11-29T16:33:32.288Z",
+   "tendencia": 119.02,
+   "bajo": 70,
+   "medio30": 168.47,
+   "actualizado": "2026-12-07T15:42:06.843Z",
    "variantes": {
     "holo": {
-     "tendencia": 178.84,
-     "bajo": 84.9
+     "tendencia": 119.02,
+     "bajo": 70
     }
    }
   },
   "swsh11-186": {
-   "tendencia": 595.12,
-   "bajo": 300,
-   "medio30": 954.21,
-   "actualizado": "2026-11-29T16:33:32.288Z",
+   "tendencia": 661.63,
+   "bajo": 250,
+   "medio30": 999.6,
+   "actualizado": "2026-12-07T15:42:06.843Z",
    "variantes": {
     "holo": {
-     "tendencia": 595.12,
-     "bajo": 300
+     "tendencia": 661.63,
+     "bajo": 250
     }
    }
   },
   "sv02-203": {
-   "tendencia": 201.15,
-   "bajo": 95,
-   "medio30": 203.48,
-   "actualizado": "2026-11-29T16:33:32.288Z",
+   "tendencia": 174.97,
+   "bajo": 98.9,
+   "medio30": 191.73,
+   "actualizado": "2026-12-07T15:42:06.843Z",
    "variantes": {
     "holo": {
-     "tendencia": 201.15,
-     "bajo": 95
+     "tendencia": 174.97,
+     "bajo": 98.9
     }
    }
   },
   "swshp-SWSH284": {
-   "tendencia": 9.36,
-   "bajo": 7,
-   "medio30": 10.53,
-   "actualizado": "2026-11-29T16:33:32.244Z",
+   "tendencia": 10.01,
+   "bajo": 6.89,
+   "medio30": 9.87,
+   "actualizado": "2026-12-07T15:42:06.843Z",
    "variantes": {
     "holo": {
-     "tendencia": 9.36,
-     "bajo": 7
+     "tendencia": 10.01,
+     "bajo": 6.89
     }
    }
   }

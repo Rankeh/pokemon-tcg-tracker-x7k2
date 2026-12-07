@@ -1,5 +1,5 @@
 {
- "generado": "2026-11-23",
+ "generado": "2026-12-07",
  "fuente": "TCGdex (datos MIT), ilustrador = «AKIRA EGAWA» (coincidencia exacta)",
  "ilustrador": "AKIRA EGAWA",
  "totales": {
@@ -229,6 +229,10 @@
     {
      "id": "normal",
      "nombre": "Normal"
+    },
+    {
+     "id": "reverse",
+     "nombre": "Reverse holo"
     }
    ],
    "arteCompleto": false
@@ -523,18 +527,78 @@
    "arteCompleto": false
   },
   {
-   "id": "sv07-025",
-   "categoriaColeccion": "comun",
-   "nombre": "Turtonator",
-   "numero": "025",
-   "expansion": "sv07",
-   "nombreExpansion": "Corona Astral",
-   "serie": "sv",
-   "rareza": "Común",
+   "id": "swsh2-25",
+   "categoriaColeccion": "rara",
+   "nombre": "Ninetales",
+   "numero": "25",
+   "expansion": "swsh2",
+   "nombreExpansion": "Choque Rebelde",
+   "serie": "swsh",
+   "rareza": "Rara",
    "ilustrador": "AKIRA EGAWA",
-   "imagen": "https://assets.tcgdex.net/es/sv/sv07/025/high.webp",
+   "imagen": "https://assets.tcgdex.net/es/swsh/swsh2/25/high.webp",
    "dexId": [
-    776
+    38
+   ],
+   "estadoImagen": "espanol-verificada",
+   "idiomaImagen": "es",
+   "imagenCarga": true,
+   "origenImagen": "TCGdex (campo image)",
+   "variantes": [
+    {
+     "id": "normal",
+     "nombre": "Normal"
+    },
+    {
+     "id": "reverse",
+     "nombre": "Reverse holo"
+    }
+   ],
+   "arteCompleto": false
+  },
+  {
+   "id": "swsh3.5-25",
+   "categoriaColeccion": "infrecuente",
+   "nombre": "Machoke",
+   "numero": "25",
+   "expansion": "swsh3.5",
+   "nombreExpansion": "Camino de Campeones",
+   "serie": "swsh",
+   "rareza": "Uncommon",
+   "ilustrador": "AKIRA EGAWA",
+   "imagen": "https://assets.tcgdex.net/es/swsh/swsh3.5/25/high.webp",
+   "dexId": [
+    67
+   ],
+   "estadoImagen": "espanol-verificada",
+   "idiomaImagen": "es",
+   "imagenCarga": true,
+   "origenImagen": "TCGdex (campo image)",
+   "variantes": [
+    {
+     "id": "normal",
+     "nombre": "Normal"
+    },
+    {
+     "id": "reverse",
+     "nombre": "Reverse holo"
+    }
+   ],
+   "arteCompleto": false
+  },
+  {
+   "id": "me03-025",
+   "categoriaColeccion": "infrecuente",
+   "nombre": "Volcanion",
+   "numero": "025",
+   "expansion": "me03",
+   "nombreExpansion": "Equilibrio Perfecto",
+   "serie": "me",
+   "rareza": "Uncommon",
+   "ilustrador": "AKIRA EGAWA",
+   "imagen": "https://assets.tcgdex.net/es/me/me03/025/high.webp",
+   "dexId": [
+    721
    ],
    "estadoImagen": "espanol-verificada",
    "idiomaImagen": "es",
@@ -584,78 +648,18 @@
    "arteCompleto": false
   },
   {
-   "id": "swsh3.5-25",
-   "categoriaColeccion": "infrecuente",
-   "nombre": "Machoke",
-   "numero": "25",
-   "expansion": "swsh3.5",
-   "nombreExpansion": "Camino de Campeones",
-   "serie": "swsh",
-   "rareza": "Uncommon",
-   "ilustrador": "AKIRA EGAWA",
-   "imagen": "https://assets.tcgdex.net/es/swsh/swsh3.5/25/high.webp",
-   "dexId": [
-    67
-   ],
-   "estadoImagen": "espanol-verificada",
-   "idiomaImagen": "es",
-   "imagenCarga": true,
-   "origenImagen": "TCGdex (campo image)",
-   "variantes": [
-    {
-     "id": "normal",
-     "nombre": "Normal"
-    },
-    {
-     "id": "reverse",
-     "nombre": "Reverse holo"
-    }
-   ],
-   "arteCompleto": false
-  },
-  {
-   "id": "swsh2-25",
-   "categoriaColeccion": "rara",
-   "nombre": "Ninetales",
-   "numero": "25",
-   "expansion": "swsh2",
-   "nombreExpansion": "Choque Rebelde",
-   "serie": "swsh",
-   "rareza": "Rara",
-   "ilustrador": "AKIRA EGAWA",
-   "imagen": "https://assets.tcgdex.net/es/swsh/swsh2/25/high.webp",
-   "dexId": [
-    38
-   ],
-   "estadoImagen": "espanol-verificada",
-   "idiomaImagen": "es",
-   "imagenCarga": true,
-   "origenImagen": "TCGdex (campo image)",
-   "variantes": [
-    {
-     "id": "normal",
-     "nombre": "Normal"
-    },
-    {
-     "id": "reverse",
-     "nombre": "Reverse holo"
-    }
-   ],
-   "arteCompleto": false
-  },
-  {
-   "id": "me03-025",
-   "categoriaColeccion": "infrecuente",
-   "nombre": "Volcanion",
+   "id": "sv07-025",
+   "categoriaColeccion": "comun",
+   "nombre": "Turtonator",
    "numero": "025",
-   "expansion": "me03",
-   "nombreExpansion": "Equilibrio Perfecto",
-   "serie": "me",
-   "rareza": "Uncommon",
+   "expansion": "sv07",
+   "nombreExpansion": "Corona Astral",
+   "serie": "sv",
+   "rareza": "Común",
    "ilustrador": "AKIRA EGAWA",
-   "imagen": "https://assets.tcgdex.net/es/me/me03/025/high.webp",
+   "imagen": "https://assets.tcgdex.net/es/sv/sv07/025/high.webp",
    "dexId": [
-    721
+    776
    ],
    "estadoImagen": "espanol-verificada",
    "idiomaImagen": "es",
@@ -1053,6 +1057,36 @@
    "arteCompleto": false
   },
   {
+   "id": "swsh10-058",
+   "categoriaColeccion": "comun",
+   "nombre": "Misdreavus",
+   "numero": "058",
+   "expansion": "swsh10",
+   "nombreExpansion": "Resplandor Astral",
+   "serie": "swsh",
+   "rareza": "Común",
+   "ilustrador": "AKIRA EGAWA",
+   "imagen": "https://assets.tcgdex.net/es/swsh/swsh10/058/high.webp",
+   "dexId": [
+    200
+   ],
+   "estadoImagen": "espanol-verificada",
+   "idiomaImagen": "es",
+   "imagenCarga": true,
+   "origenImagen": "TCGdex (campo image)",
+   "variantes": [
+    {
+     "id": "normal",
+     "nombre": "Normal"
+    },
+    {
+     "id": "reverse",
+     "nombre": "Reverse holo"
+    }
+   ],
+   "arteCompleto": false
+  },
+  {
    "id": "sv02-058",
    "categoriaColeccion": "comun",
    "nombre": "Frigibax",
@@ -1085,36 +1119,6 @@
      "sello": [
       "snowflake"
      ]
-    }
-   ],
-   "arteCompleto": false
-  },
-  {
-   "id": "swsh10-058",
-   "categoriaColeccion": "comun",
-   "nombre": "Misdreavus",
-   "numero": "058",
-   "expansion": "swsh10",
-   "nombreExpansion": "Resplandor Astral",
-   "serie": "swsh",
-   "rareza": "Común",
-   "ilustrador": "AKIRA EGAWA",
-   "imagen": "https://assets.tcgdex.net/es/swsh/swsh10/058/high.webp",
-   "dexId": [
-    200
-   ],
-   "estadoImagen": "espanol-verificada",
-   "idiomaImagen": "es",
-   "imagenCarga": true,
-   "origenImagen": "TCGdex (campo image)",
-   "variantes": [
-    {
-     "id": "normal",
-     "nombre": "Normal"
-    },
-    {
-     "id": "reverse",
-     "nombre": "Reverse holo"
     }
    ],
    "arteCompleto": false
@@ -1230,6 +1234,10 @@
     {
      "id": "normal",
      "nombre": "Normal"
+    },
+    {
+     "id": "reverse",
+     "nombre": "Reverse holo"
     }
    ],
    "arteCompleto": false
@@ -1381,6 +1389,32 @@
    "arteCompleto": false
   },
   {
+   "id": "swsh7-95",
+   "categoriaColeccion": "otra",
+   "nombre": "Umbreon VMAX",
+   "numero": "95",
+   "expansion": "swsh7",
+   "nombreExpansion": "Cielos Evolutivos",
+   "serie": "swsh",
+   "rareza": "Holo Rara VMAX",
+   "ilustrador": "AKIRA EGAWA",
+   "imagen": "https://assets.tcgdex.net/es/swsh/swsh7/95/high.webp",
+   "dexId": [
+    197
+   ],
+   "estadoImagen": "espanol-verificada",
+   "idiomaImagen": "es",
+   "imagenCarga": true,
+   "origenImagen": "TCGdex (campo image)",
+   "variantes": [
+    {
+     "id": "holo",
+     "nombre": "Holo"
+    }
+   ],
+   "arteCompleto": false
+  },
+  {
    "id": "sv09-095",
    "categoriaColeccion": "rara",
    "nombre": "Tyranitar",
@@ -1410,32 +1444,6 @@
      "id": "reverse",
      "nombre": "Reverse holo"
     },
-    {
-     "id": "holo",
-     "nombre": "Holo"
-    }
-   ],
-   "arteCompleto": false
-  },
-  {
-   "id": "swsh7-95",
-   "categoriaColeccion": "otra",
-   "nombre": "Umbreon VMAX",
-   "numero": "95",
-   "expansion": "swsh7",
-   "nombreExpansion": "Cielos Evolutivos",
-   "serie": "swsh",
-   "rareza": "Holo Rara VMAX",
-   "ilustrador": "AKIRA EGAWA",
-   "imagen": "https://assets.tcgdex.net/es/swsh/swsh7/95/high.webp",
-   "dexId": [
-    197
-   ],
-   "estadoImagen": "espanol-verificada",
-   "idiomaImagen": "es",
-   "imagenCarga": true,
-   "origenImagen": "TCGdex (campo image)",
-   "variantes": [
     {
      "id": "holo",
      "nombre": "Holo"
@@ -2724,18 +2732,18 @@
    "arteCompleto": false
   },
   {
-   "id": "swsh9tg-TG05",
+   "id": "swsh12tg-TG05",
    "categoriaColeccion": "rara",
-   "nombre": "Zekrom",
+   "nombre": "Gardevoir",
    "numero": "TG05",
-   "expansion": "swsh9tg",
-   "nombreExpansion": "Astros Brillantes Galería de Entrenador",
+   "expansion": "swsh12tg",
+   "nombreExpansion": "Tempestad Plateada Galería de Entrenador",
    "serie": "swsh",
-   "rareza": "Rara",
+   "rareza": "Holo Rara",
    "ilustrador": "AKIRA EGAWA",
    "imagen": null,
    "dexId": [
-    644
+    282
    ],
    "estadoImagen": "sin-imagen",
    "idiomaImagen": null,
@@ -2750,18 +2758,18 @@
    "arteCompleto": true
   },
   {
-   "id": "swsh12tg-TG05",
+   "id": "swsh9tg-TG05",
    "categoriaColeccion": "rara",
-   "nombre": "Gardevoir",
+   "nombre": "Zekrom",
    "numero": "TG05",
-   "expansion": "swsh12tg",
-   "nombreExpansion": "Tempestad Plateada Galería de Entrenador",
+   "expansion": "swsh9tg",
+   "nombreExpansion": "Astros Brillantes Galería de Entrenador",
    "serie": "swsh",
-   "rareza": "Holo Rara",
+   "rareza": "Rara",
    "ilustrador": "AKIRA EGAWA",
    "imagen": null,
    "dexId": [
-    282
+    644
    ],
    "estadoImagen": "sin-imagen",
    "idiomaImagen": null,

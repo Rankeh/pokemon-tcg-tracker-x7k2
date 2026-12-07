@@ -1,5 +1,5 @@
 {
- "generado": "2026-11-23",
+ "generado": "2026-12-07",
  "fuente": "TCGdex (datos MIT), ilustrador = «Shinji Kanda» (coincidencia exacta)",
  "ilustrador": "Shinji Kanda",
  "totales": {
@@ -274,36 +274,6 @@
    "arteCompleto": false
   },
   {
-   "id": "sv01-043",
-   "categoriaColeccion": "rara",
-   "nombre": "Slowbro",
-   "numero": "043",
-   "expansion": "sv01",
-   "nombreExpansion": "Escarlata y Púrpura",
-   "serie": "sv",
-   "rareza": "Rara",
-   "ilustrador": "Shinji Kanda",
-   "imagen": "https://assets.tcgdex.net/es/sv/sv01/043/high.webp",
-   "dexId": [
-    80
-   ],
-   "estadoImagen": "espanol-verificada",
-   "idiomaImagen": "es",
-   "imagenCarga": true,
-   "origenImagen": "TCGdex (campo image)",
-   "variantes": [
-    {
-     "id": "reverse",
-     "nombre": "Reverse holo"
-    },
-    {
-     "id": "holo",
-     "nombre": "Holo"
-    }
-   ],
-   "arteCompleto": false
-  },
-  {
    "id": "sv05-043",
    "categoriaColeccion": "infrecuente",
    "nombre": "Sharpedo",
@@ -329,6 +299,36 @@
     {
      "id": "reverse",
      "nombre": "Reverse holo"
+    }
+   ],
+   "arteCompleto": false
+  },
+  {
+   "id": "sv01-043",
+   "categoriaColeccion": "rara",
+   "nombre": "Slowbro",
+   "numero": "043",
+   "expansion": "sv01",
+   "nombreExpansion": "Escarlata y Púrpura",
+   "serie": "sv",
+   "rareza": "Rara",
+   "ilustrador": "Shinji Kanda",
+   "imagen": "https://assets.tcgdex.net/es/sv/sv01/043/high.webp",
+   "dexId": [
+    80
+   ],
+   "estadoImagen": "espanol-verificada",
+   "idiomaImagen": "es",
+   "imagenCarga": true,
+   "origenImagen": "TCGdex (campo image)",
+   "variantes": [
+    {
+     "id": "reverse",
+     "nombre": "Reverse holo"
+    },
+    {
+     "id": "holo",
+     "nombre": "Holo"
     }
    ],
    "arteCompleto": false
@@ -413,6 +413,10 @@
     {
      "id": "normal",
      "nombre": "Normal"
+    },
+    {
+     "id": "reverse",
+     "nombre": "Reverse holo"
     }
    ],
    "arteCompleto": false
