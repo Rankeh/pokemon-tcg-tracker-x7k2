@@ -1,5 +1,5 @@
 {
- "generado": "2026-12-07",
+ "generado": "2026-12-14",
  "fuente": "TCGdex (datos MIT), ilustrador = «Shinji Kanda» (coincidencia exacta)",
  "ilustrador": "Shinji Kanda",
  "totales": {
@@ -688,18 +688,18 @@
    "arteCompleto": false
   },
   {
-   "id": "sv04-113",
-   "categoriaColeccion": "infrecuente",
-   "nombre": "Absol",
+   "id": "swsh11-113",
+   "categoriaColeccion": "rara",
+   "nombre": "Ariados",
    "numero": "113",
-   "expansion": "sv04",
-   "nombreExpansion": "Brecha Paradójica",
-   "serie": "sv",
-   "rareza": "Uncommon",
+   "expansion": "swsh11",
+   "nombreExpansion": "Origen Perdido",
+   "serie": "swsh",
+   "rareza": "Rara",
    "ilustrador": "Shinji Kanda",
-   "imagen": "https://assets.tcgdex.net/es/sv/sv04/113/high.webp",
+   "imagen": "https://assets.tcgdex.net/es/swsh/swsh11/113/high.webp",
    "dexId": [
-    359
+    168
    ],
    "estadoImagen": "espanol-verificada",
    "idiomaImagen": "es",
@@ -718,18 +718,18 @@
    "arteCompleto": false
   },
   {
-   "id": "swsh11-113",
-   "categoriaColeccion": "rara",
-   "nombre": "Ariados",
+   "id": "sv04-113",
+   "categoriaColeccion": "infrecuente",
+   "nombre": "Absol",
    "numero": "113",
-   "expansion": "swsh11",
-   "nombreExpansion": "Origen Perdido",
-   "serie": "swsh",
-   "rareza": "Rara",
+   "expansion": "sv04",
+   "nombreExpansion": "Brecha Paradójica",
+   "serie": "sv",
+   "rareza": "Uncommon",
    "ilustrador": "Shinji Kanda",
-   "imagen": "https://assets.tcgdex.net/es/swsh/swsh11/113/high.webp",
+   "imagen": "https://assets.tcgdex.net/es/sv/sv04/113/high.webp",
    "dexId": [
-    168
+    359
    ],
    "estadoImagen": "espanol-verificada",
    "idiomaImagen": "es",

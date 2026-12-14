@@ -1,5 +1,5 @@
 {
- "generado": "2026-12-07",
+ "generado": "2026-12-14",
  "fuente": "TCGdex (datos MIT), ilustrador = «AKIRA EGAWA» (coincidencia exacta)",
  "ilustrador": "AKIRA EGAWA",
  "totales": {
@@ -294,6 +294,36 @@
    "arteCompleto": false
   },
   {
+   "id": "swsh11-016",
+   "categoriaColeccion": "comun",
+   "nombre": "Phantump",
+   "numero": "016",
+   "expansion": "swsh11",
+   "nombreExpansion": "Origen Perdido",
+   "serie": "swsh",
+   "rareza": "Común",
+   "ilustrador": "AKIRA EGAWA",
+   "imagen": "https://assets.tcgdex.net/es/swsh/swsh11/016/high.webp",
+   "dexId": [
+    708
+   ],
+   "estadoImagen": "espanol-verificada",
+   "idiomaImagen": "es",
+   "imagenCarga": true,
+   "origenImagen": "TCGdex (campo image)",
+   "variantes": [
+    {
+     "id": "normal",
+     "nombre": "Normal"
+    },
+    {
+     "id": "reverse",
+     "nombre": "Reverse holo"
+    }
+   ],
+   "arteCompleto": false
+  },
+  {
    "id": "sm11-16",
    "categoriaColeccion": "infrecuente",
    "nombre": "Lurantis",
@@ -320,36 +350,6 @@
      "id": "reverse",
      "nombre": "Reverse holo",
      "deducida": true
-    }
-   ],
-   "arteCompleto": false
-  },
-  {
-   "id": "swsh11-016",
-   "categoriaColeccion": "comun",
-   "nombre": "Phantump",
-   "numero": "016",
-   "expansion": "swsh11",
-   "nombreExpansion": "Origen Perdido",
-   "serie": "swsh",
-   "rareza": "Común",
-   "ilustrador": "AKIRA EGAWA",
-   "imagen": "https://assets.tcgdex.net/es/swsh/swsh11/016/high.webp",
-   "dexId": [
-    708
-   ],
-   "estadoImagen": "espanol-verificada",
-   "idiomaImagen": "es",
-   "imagenCarga": true,
-   "origenImagen": "TCGdex (campo image)",
-   "variantes": [
-    {
-     "id": "normal",
-     "nombre": "Normal"
-    },
-    {
-     "id": "reverse",
-     "nombre": "Reverse holo"
     }
    ],
    "arteCompleto": false
@@ -587,36 +587,6 @@
    "arteCompleto": false
   },
   {
-   "id": "me03-025",
-   "categoriaColeccion": "infrecuente",
-   "nombre": "Volcanion",
-   "numero": "025",
-   "expansion": "me03",
-   "nombreExpansion": "Equilibrio Perfecto",
-   "serie": "me",
-   "rareza": "Uncommon",
-   "ilustrador": "AKIRA EGAWA",
-   "imagen": "https://assets.tcgdex.net/es/me/me03/025/high.webp",
-   "dexId": [
-    721
-   ],
-   "estadoImagen": "espanol-verificada",
-   "idiomaImagen": "es",
-   "imagenCarga": true,
-   "origenImagen": "TCGdex (campo image)",
-   "variantes": [
-    {
-     "id": "normal",
-     "nombre": "Normal"
-    },
-    {
-     "id": "reverse",
-     "nombre": "Reverse holo"
-    }
-   ],
-   "arteCompleto": false
-  },
-  {
    "id": "sm12-25",
    "categoriaColeccion": "infrecuente",
    "nombre": "Flareon",
@@ -643,6 +613,36 @@
      "id": "reverse",
      "nombre": "Reverse holo",
      "deducida": true
+    }
+   ],
+   "arteCompleto": false
+  },
+  {
+   "id": "me03-025",
+   "categoriaColeccion": "infrecuente",
+   "nombre": "Volcanion",
+   "numero": "025",
+   "expansion": "me03",
+   "nombreExpansion": "Equilibrio Perfecto",
+   "serie": "me",
+   "rareza": "Uncommon",
+   "ilustrador": "AKIRA EGAWA",
+   "imagen": "https://assets.tcgdex.net/es/me/me03/025/high.webp",
+   "dexId": [
+    721
+   ],
+   "estadoImagen": "espanol-verificada",
+   "idiomaImagen": "es",
+   "imagenCarga": true,
+   "origenImagen": "TCGdex (campo image)",
+   "variantes": [
+    {
+     "id": "normal",
+     "nombre": "Normal"
+    },
+    {
+     "id": "reverse",
+     "nombre": "Reverse holo"
     }
    ],
    "arteCompleto": false
@@ -1623,6 +1623,32 @@
    "arteCompleto": false
   },
   {
+   "id": "me05-116",
+   "categoriaColeccion": "sir",
+   "nombre": "Mega-Darkrai ex",
+   "numero": "116",
+   "expansion": "me05",
+   "nombreExpansion": "Oscuridad Absoluta",
+   "serie": "me",
+   "rareza": "Rara Ilustración Especial",
+   "ilustrador": "AKIRA EGAWA",
+   "imagen": "https://assets.tcgdex.net/es/me/me05/116/high.webp",
+   "dexId": [
+    491
+   ],
+   "estadoImagen": "espanol-verificada",
+   "idiomaImagen": "es",
+   "imagenCarga": true,
+   "origenImagen": "TCGdex (campo image)",
+   "variantes": [
+    {
+     "id": "holo",
+     "nombre": "Holo"
+    }
+   ],
+   "arteCompleto": true
+  },
+  {
    "id": "sm11-116",
    "categoriaColeccion": "comun",
    "nombre": "Riolu",
@@ -1652,32 +1678,6 @@
     }
    ],
    "arteCompleto": false
-  },
-  {
-   "id": "me05-116",
-   "categoriaColeccion": "sir",
-   "nombre": "Mega-Darkrai ex",
-   "numero": "116",
-   "expansion": "me05",
-   "nombreExpansion": "Oscuridad Absoluta",
-   "serie": "me",
-   "rareza": "Rara Ilustración Especial",
-   "ilustrador": "AKIRA EGAWA",
-   "imagen": "https://assets.tcgdex.net/es/me/me05/116/high.webp",
-   "dexId": [
-    491
-   ],
-   "estadoImagen": "espanol-verificada",
-   "idiomaImagen": "es",
-   "imagenCarga": true,
-   "origenImagen": "TCGdex (campo image)",
-   "variantes": [
-    {
-     "id": "holo",
-     "nombre": "Holo"
-    }
-   ],
-   "arteCompleto": true
   },
   {
    "id": "swsh2-118",
@@ -2732,18 +2732,18 @@
    "arteCompleto": false
   },
   {
-   "id": "swsh12tg-TG05",
+   "id": "swsh9tg-TG05",
    "categoriaColeccion": "rara",
-   "nombre": "Gardevoir",
+   "nombre": "Zekrom",
    "numero": "TG05",
-   "expansion": "swsh12tg",
-   "nombreExpansion": "Tempestad Plateada Galería de Entrenador",
+   "expansion": "swsh9tg",
+   "nombreExpansion": "Astros Brillantes Galería de Entrenador",
    "serie": "swsh",
-   "rareza": "Holo Rara",
+   "rareza": "Rara",
    "ilustrador": "AKIRA EGAWA",
    "imagen": null,
    "dexId": [
-    282
+    644
    ],
    "estadoImagen": "sin-imagen",
    "idiomaImagen": null,
@@ -2758,18 +2758,18 @@
    "arteCompleto": true
   },
   {
-   "id": "swsh9tg-TG05",
+   "id": "swsh12tg-TG05",
    "categoriaColeccion": "rara",
-   "nombre": "Zekrom",
+   "nombre": "Gardevoir",
    "numero": "TG05",
-   "expansion": "swsh9tg",
-   "nombreExpansion": "Astros Brillantes Galería de Entrenador",
+   "expansion": "swsh12tg",
+   "nombreExpansion": "Tempestad Plateada Galería de Entrenador",
    "serie": "swsh",
-   "rareza": "Rara",
+   "rareza": "Holo Rara",
    "ilustrador": "AKIRA EGAWA",
    "imagen": null,
    "dexId": [
-    644
+    282
    ],
    "estadoImagen": "sin-imagen",
    "idiomaImagen": null,
