@@ -5,34 +5,10 @@
  "nota": "Precio del mercado europeo; Cardmarket no separa por idioma de la carta.",
  "cartas": {
   "30th-023": {
-   "tendencia": 0.36,
-   "bajo": 0.02,
-   "medio30": 0.4,
-   "actualizado": "2026-12-14T12:23:52.568Z",
-   "variantes": {
-    "holo": {
-     "tendencia": 0.36,
-     "bajo": 0.02
-    }
-   }
-  },
-  "30th-024": {
-   "tendencia": 0.33,
-   "bajo": 0.02,
-   "medio30": 0.39,
-   "actualizado": "2026-12-14T12:23:52.568Z",
-   "variantes": {
-    "holo": {
-     "tendencia": 0.33,
-     "bajo": 0.02
-    }
-   }
-  },
-  "30th-025": {
    "tendencia": 0.34,
    "bajo": 0.02,
-   "medio30": 0.42,
-   "actualizado": "2026-12-14T12:23:52.553Z",
+   "medio30": 0.38,
+   "actualizado": "2026-12-20T14:33:53.533Z",
    "variantes": {
     "holo": {
      "tendencia": 0.34,
@@ -40,50 +16,74 @@
     }
    }
   },
-  "30th-026": {
-   "tendencia": 0.64,
-   "bajo": 0.02,
-   "medio30": 0.69,
-   "actualizado": "2026-12-14T12:23:52.553Z",
+  "30th-024": {
+   "tendencia": 0.34,
+   "bajo": 0.03,
+   "medio30": 0.37,
+   "actualizado": "2026-12-20T14:33:53.538Z",
    "variantes": {
     "holo": {
-     "tendencia": 0.64,
-     "bajo": 0.02
+     "tendencia": 0.34,
+     "bajo": 0.03
+    }
+   }
+  },
+  "30th-025": {
+   "tendencia": 0.36,
+   "bajo": 0.03,
+   "medio30": 0.39,
+   "actualizado": "2026-12-20T14:33:53.557Z",
+   "variantes": {
+    "holo": {
+     "tendencia": 0.36,
+     "bajo": 0.03
+    }
+   }
+  },
+  "30th-026": {
+   "tendencia": 0.6,
+   "bajo": 0.15,
+   "medio30": 0.66,
+   "actualizado": "2026-12-20T14:33:53.575Z",
+   "variantes": {
+    "holo": {
+     "tendencia": 0.6,
+     "bajo": 0.15
     }
    }
   },
   "30th-027": {
-   "tendencia": 0.35,
+   "tendencia": 0.32,
    "bajo": 0.02,
-   "medio30": 0.42,
-   "actualizado": "2026-12-14T12:23:52.585Z",
+   "medio30": 0.39,
+   "actualizado": "2026-12-20T14:33:53.538Z",
    "variantes": {
     "holo": {
-     "tendencia": 0.35,
+     "tendencia": 0.32,
      "bajo": 0.02
     }
    }
   },
   "30th-028": {
-   "tendencia": 0.41,
+   "tendencia": 0.38,
    "bajo": 0.02,
-   "medio30": 0.48,
-   "actualizado": "2026-12-14T12:23:52.570Z",
+   "medio30": 0.44,
+   "actualizado": "2026-12-20T14:33:53.575Z",
    "variantes": {
     "holo": {
-     "tendencia": 0.41,
+     "tendencia": 0.38,
      "bajo": 0.02
     }
    }
   },
   "30th-029": {
-   "tendencia": 0.62,
+   "tendencia": 0.6,
    "bajo": 0.1,
-   "medio30": 0.67,
-   "actualizado": "2026-12-14T12:23:52.587Z",
+   "medio30": 0.64,
+   "actualizado": "2026-12-20T14:33:53.538Z",
    "variantes": {
     "holo": {
-     "tendencia": 0.62,
+     "tendencia": 0.6,
      "bajo": 0.1
     }
    }
@@ -91,8 +91,8 @@
   "30th-030": {
    "tendencia": 0.32,
    "bajo": 0.02,
-   "medio30": 0.35,
-   "actualizado": "2026-12-14T12:23:52.592Z",
+   "medio30": 0.33,
+   "actualizado": "2026-12-20T14:33:53.575Z",
    "variantes": {
     "holo": {
      "tendencia": 0.32,
@@ -101,106 +101,46 @@
    }
   },
   "30th-031": {
-   "tendencia": 0.67,
-   "bajo": 0.05,
-   "medio30": 0.68,
-   "actualizado": "2026-12-14T12:23:52.592Z",
+   "tendencia": 0.65,
+   "bajo": 0.2,
+   "medio30": 0.67,
+   "actualizado": "2026-12-20T14:33:53.575Z",
    "variantes": {
     "holo": {
-     "tendencia": 0.67,
-     "bajo": 0.05
+     "tendencia": 0.65,
+     "bajo": 0.2
     }
    }
   },
   "30th-032": {
-   "tendencia": 0.93,
-   "bajo": 0.35,
-   "medio30": 0.99,
-   "actualizado": "2026-12-14T12:23:52.585Z",
+   "tendencia": 0.9,
+   "bajo": 0.39,
+   "medio30": 0.94,
+   "actualizado": "2026-12-20T14:33:53.575Z",
    "variantes": {
     "holo": {
-     "tendencia": 0.93,
-     "bajo": 0.35
+     "tendencia": 0.9,
+     "bajo": 0.39
     }
    }
   },
   "30th-033": {
-   "tendencia": 0.35,
+   "tendencia": 0.33,
    "bajo": 0.04,
-   "medio30": 0.41,
-   "actualizado": "2026-12-14T12:23:52.587Z",
+   "medio30": 0.38,
+   "actualizado": "2026-12-20T14:33:53.575Z",
    "variantes": {
     "holo": {
-     "tendencia": 0.35,
+     "tendencia": 0.33,
      "bajo": 0.04
     }
    }
   },
   "30th-034": {
-   "tendencia": 0.41,
-   "bajo": 0.02,
-   "medio30": 0.45,
-   "actualizado": "2026-12-14T12:23:52.562Z",
-   "variantes": {
-    "holo": {
-     "tendencia": 0.41,
-     "bajo": 0.02
-    }
-   }
-  },
-  "30th-035": {
-   "tendencia": 0.7,
-   "bajo": 0.02,
-   "medio30": 0.78,
-   "actualizado": "2026-12-14T12:23:52.592Z",
-   "variantes": {
-    "holo": {
-     "tendencia": 0.7,
-     "bajo": 0.02
-    }
-   }
-  },
-  "30th-036": {
-   "tendencia": 0.39,
-   "bajo": 0.02,
-   "medio30": 0.48,
-   "actualizado": "2026-12-14T12:23:52.568Z",
-   "variantes": {
-    "holo": {
-     "tendencia": 0.39,
-     "bajo": 0.02
-    }
-   }
-  },
-  "30th-037": {
-   "tendencia": 0.35,
-   "bajo": 0.02,
-   "medio30": 0.38,
-   "actualizado": "2026-12-14T12:23:52.570Z",
-   "variantes": {
-    "holo": {
-     "tendencia": 0.35,
-     "bajo": 0.02
-    }
-   }
-  },
-  "30th-038": {
-   "tendencia": 0.34,
-   "bajo": 0.02,
-   "medio30": 0.38,
-   "actualizado": "2026-12-14T12:23:52.585Z",
-   "variantes": {
-    "holo": {
-     "tendencia": 0.34,
-     "bajo": 0.02
-    }
-   }
-  },
-  "30th-039": {
    "tendencia": 0.38,
    "bajo": 0.02,
-   "medio30": 0.43,
-   "actualizado": "2026-12-14T12:23:52.585Z",
+   "medio30": 0.42,
+   "actualizado": "2026-12-20T14:33:53.538Z",
    "variantes": {
     "holo": {
      "tendencia": 0.38,
@@ -208,47 +148,107 @@
     }
    }
   },
-  "30th-040": {
-   "tendencia": 1.25,
-   "bajo": 0.15,
-   "medio30": 1.27,
-   "actualizado": "2026-12-14T12:23:52.585Z",
+  "30th-035": {
+   "tendencia": 0.62,
+   "bajo": 0.08,
+   "medio30": 0.72,
+   "actualizado": "2026-12-20T14:33:53.575Z",
    "variantes": {
     "holo": {
-     "tendencia": 1.25,
+     "tendencia": 0.62,
+     "bajo": 0.08
+    }
+   }
+  },
+  "30th-036": {
+   "tendencia": 0.4,
+   "bajo": 0.02,
+   "medio30": 0.44,
+   "actualizado": "2026-12-20T14:33:53.575Z",
+   "variantes": {
+    "holo": {
+     "tendencia": 0.4,
+     "bajo": 0.02
+    }
+   }
+  },
+  "30th-037": {
+   "tendencia": 0.33,
+   "bajo": 0.02,
+   "medio30": 0.36,
+   "actualizado": "2026-12-20T14:33:53.575Z",
+   "variantes": {
+    "holo": {
+     "tendencia": 0.33,
+     "bajo": 0.02
+    }
+   }
+  },
+  "30th-038": {
+   "tendencia": 0.31,
+   "bajo": 0.02,
+   "medio30": 0.35,
+   "actualizado": "2026-12-20T14:33:53.538Z",
+   "variantes": {
+    "holo": {
+     "tendencia": 0.31,
+     "bajo": 0.02
+    }
+   }
+  },
+  "30th-039": {
+   "tendencia": 0.33,
+   "bajo": 0.02,
+   "medio30": 0.4,
+   "actualizado": "2026-12-20T14:33:53.575Z",
+   "variantes": {
+    "holo": {
+     "tendencia": 0.33,
+     "bajo": 0.02
+    }
+   }
+  },
+  "30th-040": {
+   "tendencia": 1.03,
+   "bajo": 0.15,
+   "medio30": 1.27,
+   "actualizado": "2026-12-20T14:33:53.575Z",
+   "variantes": {
+    "holo": {
+     "tendencia": 1.03,
      "bajo": 0.15
     }
    }
   },
   "30th-041": {
    "tendencia": 0.34,
-   "bajo": 0.04,
-   "medio30": 0.38,
-   "actualizado": "2026-12-14T12:23:52.553Z",
+   "bajo": 0.02,
+   "medio30": 0.37,
+   "actualizado": "2026-12-20T14:33:53.575Z",
    "variantes": {
     "holo": {
      "tendencia": 0.34,
-     "bajo": 0.04
+     "bajo": 0.02
     }
    }
   },
   "30th-042": {
-   "tendencia": 0.61,
-   "bajo": 0.1,
-   "medio30": 0.67,
-   "actualizado": "2026-12-14T12:23:52.562Z",
+   "tendencia": 0.57,
+   "bajo": 0.18,
+   "medio30": 0.65,
+   "actualizado": "2026-12-20T14:33:53.533Z",
    "variantes": {
     "holo": {
-     "tendencia": 0.61,
-     "bajo": 0.1
+     "tendencia": 0.57,
+     "bajo": 0.18
     }
    }
   },
   "30th-043": {
    "tendencia": 0.38,
    "bajo": 0.02,
-   "medio30": 0.4,
-   "actualizado": "2026-12-14T12:23:52.585Z",
+   "medio30": 0.39,
+   "actualizado": "2026-12-20T14:33:53.533Z",
    "variantes": {
     "holo": {
      "tendencia": 0.38,
@@ -257,22 +257,94 @@
    }
   },
   "30th-044": {
-   "tendencia": 0.37,
+   "tendencia": 0.36,
    "bajo": 0.02,
-   "medio30": 0.41,
-   "actualizado": "2026-12-14T12:23:52.592Z",
+   "medio30": 0.39,
+   "actualizado": "2026-12-20T14:33:53.538Z",
    "variantes": {
     "holo": {
-     "tendencia": 0.37,
+     "tendencia": 0.36,
      "bajo": 0.02
     }
    }
   },
   "30th-045": {
+   "tendencia": 0.35,
+   "bajo": 0.02,
+   "medio30": 0.36,
+   "actualizado": "2026-12-20T14:33:53.559Z",
+   "variantes": {
+    "holo": {
+     "tendencia": 0.35,
+     "bajo": 0.02
+    }
+   }
+  },
+  "30th-046": {
+   "tendencia": 0.59,
+   "bajo": 0.05,
+   "medio30": 0.63,
+   "actualizado": "2026-12-20T14:33:53.575Z",
+   "variantes": {
+    "holo": {
+     "tendencia": 0.59,
+     "bajo": 0.05
+    }
+   }
+  },
+  "30th-047": {
+   "tendencia": 0.57,
+   "bajo": 0.1,
+   "medio30": 0.64,
+   "actualizado": "2026-12-20T14:33:53.559Z",
+   "variantes": {
+    "holo": {
+     "tendencia": 0.57,
+     "bajo": 0.1
+    }
+   }
+  },
+  "30th-048": {
+   "tendencia": 0.55,
+   "bajo": 0.05,
+   "medio30": 0.65,
+   "actualizado": "2026-12-20T14:33:53.559Z",
+   "variantes": {
+    "holo": {
+     "tendencia": 0.55,
+     "bajo": 0.05
+    }
+   }
+  },
+  "30th-049": {
+   "tendencia": 0.3,
+   "bajo": 0.02,
+   "medio30": 0.35,
+   "actualizado": "2026-12-20T14:33:53.559Z",
+   "variantes": {
+    "holo": {
+     "tendencia": 0.3,
+     "bajo": 0.02
+    }
+   }
+  },
+  "30th-050": {
+   "tendencia": 0.66,
+   "bajo": 0.05,
+   "medio30": 0.74,
+   "actualizado": "2026-12-20T14:33:53.533Z",
+   "variantes": {
+    "holo": {
+     "tendencia": 0.66,
+     "bajo": 0.05
+    }
+   }
+  },
+  "30th-051": {
    "tendencia": 0.33,
    "bajo": 0.02,
-   "medio30": 0.38,
-   "actualizado": "2026-12-14T12:23:52.587Z",
+   "medio30": 0.35,
+   "actualizado": "2026-12-20T14:33:53.538Z",
    "variantes": {
     "holo": {
      "tendencia": 0.33,
@@ -280,86 +352,14 @@
     }
    }
   },
-  "30th-046": {
-   "tendencia": 0.63,
-   "bajo": 0.02,
-   "medio30": 0.66,
-   "actualizado": "2026-12-14T12:23:52.592Z",
-   "variantes": {
-    "holo": {
-     "tendencia": 0.63,
-     "bajo": 0.02
-    }
-   }
-  },
-  "30th-047": {
-   "tendencia": 0.61,
-   "bajo": 0.1,
-   "medio30": 0.68,
-   "actualizado": "2026-12-14T12:23:52.592Z",
-   "variantes": {
-    "holo": {
-     "tendencia": 0.61,
-     "bajo": 0.1
-    }
-   }
-  },
-  "30th-048": {
-   "tendencia": 0.61,
-   "bajo": 0.1,
-   "medio30": 0.68,
-   "actualizado": "2026-12-14T12:23:52.592Z",
-   "variantes": {
-    "holo": {
-     "tendencia": 0.61,
-     "bajo": 0.1
-    }
-   }
-  },
-  "30th-049": {
-   "tendencia": 0.32,
-   "bajo": 0.02,
-   "medio30": 0.36,
-   "actualizado": "2026-12-14T12:23:52.585Z",
-   "variantes": {
-    "holo": {
-     "tendencia": 0.32,
-     "bajo": 0.02
-    }
-   }
-  },
-  "30th-050": {
-   "tendencia": 0.72,
-   "bajo": 0.02,
-   "medio30": 0.76,
-   "actualizado": "2026-12-14T12:23:52.592Z",
-   "variantes": {
-    "holo": {
-     "tendencia": 0.72,
-     "bajo": 0.02
-    }
-   }
-  },
-  "30th-051": {
+  "30th-052": {
    "tendencia": 0.34,
    "bajo": 0.02,
    "medio30": 0.37,
-   "actualizado": "2026-12-14T12:23:52.587Z",
+   "actualizado": "2026-12-20T14:33:53.575Z",
    "variantes": {
     "holo": {
      "tendencia": 0.34,
-     "bajo": 0.02
-    }
-   }
-  },
-  "30th-052": {
-   "tendencia": 0.38,
-   "bajo": 0.02,
-   "medio30": 0.4,
-   "actualizado": "2026-12-14T12:23:52.568Z",
-   "variantes": {
-    "holo": {
-     "tendencia": 0.38,
      "bajo": 0.02
     }
    }

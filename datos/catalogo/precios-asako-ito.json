@@ -5,17 +5,17 @@
  "nota": "Precio del mercado europeo; Cardmarket no separa por idioma de la carta.",
  "cartas": {
   "swsh2-2": {
-   "tendencia": 0.13,
+   "tendencia": 0.18,
    "bajo": 0.02,
-   "medio30": 0.18,
-   "actualizado": "2026-12-14T12:23:52.568Z",
+   "medio30": 0.17,
+   "actualizado": "2026-12-20T14:33:53.540Z",
    "variantes": {
     "normal": {
-     "tendencia": 0.13,
+     "tendencia": 0.18,
      "bajo": 0.02
     },
     "reverse": {
-     "tendencia": 0.13,
+     "tendencia": 0.18,
      "bajo": 0.02
     }
    }
@@ -23,8 +23,8 @@
   "sv05-003": {
    "tendencia": 0.04,
    "bajo": 0.02,
-   "medio30": 0.05,
-   "actualizado": "2026-12-14T12:23:52.587Z",
+   "medio30": 0.04,
+   "actualizado": "2026-12-20T14:33:53.533Z",
    "variantes": {
     "normal": {
      "tendencia": 0.04,
@@ -37,150 +37,150 @@
    }
   },
   "sm10-6": {
-   "tendencia": 0.28,
+   "tendencia": 0.29,
    "bajo": 0.02,
-   "medio30": 0.21,
-   "actualizado": "2026-12-14T12:23:52.587Z"
+   "medio30": 0.22,
+   "actualizado": "2026-12-20T14:33:53.575Z"
   },
   "sm5-10": {
-   "tendencia": 0.99,
+   "tendencia": 0.75,
    "bajo": 0.02,
-   "medio30": 0.44,
-   "actualizado": "2026-12-14T12:23:52.570Z"
+   "medio30": 0.51,
+   "actualizado": "2026-12-20T14:33:53.532Z"
   },
   "me05-015": {
-   "tendencia": 0.04,
+   "tendencia": 0.02,
    "bajo": 0.02,
    "medio30": 0.03,
-   "actualizado": "2026-12-14T12:23:52.568Z",
+   "actualizado": "2026-12-20T14:33:53.538Z",
    "variantes": {
     "normal": {
-     "tendencia": 0.04,
+     "tendencia": 0.02,
      "bajo": 0.02
     },
     "reverse": {
-     "tendencia": 0.04,
+     "tendencia": 0.02,
      "bajo": 0.02
     }
    }
   },
   "swsh8-18": {
-   "tendencia": 0.06,
+   "tendencia": 0.07,
    "bajo": 0.02,
-   "medio30": 0.06,
-   "actualizado": "2026-12-14T12:23:52.575Z",
+   "medio30": 0.07,
+   "actualizado": "2026-12-20T14:33:53.575Z",
    "variantes": {
     "normal": {
-     "tendencia": 0.06,
+     "tendencia": 0.07,
      "bajo": 0.02
     },
     "reverse": {
-     "tendencia": 0.06,
+     "tendencia": 0.07,
      "bajo": 0.02
     }
    }
   },
   "swsh11-018": {
-   "tendencia": 0.05,
+   "tendencia": 0.04,
    "bajo": 0.02,
-   "medio30": 0.06,
-   "actualizado": "2026-12-14T12:23:52.554Z",
+   "medio30": 0.05,
+   "actualizado": "2026-12-20T14:33:53.575Z",
    "variantes": {
     "normal": {
-     "tendencia": 0.05,
+     "tendencia": 0.04,
      "bajo": 0.02
     },
     "reverse": {
-     "tendencia": 0.05,
+     "tendencia": 0.04,
      "bajo": 0.02
     }
    }
   },
   "30th-027": {
-   "tendencia": 0.35,
+   "tendencia": 0.32,
    "bajo": 0.02,
-   "medio30": 0.42,
-   "actualizado": "2026-12-14T12:23:52.570Z",
+   "medio30": 0.39,
+   "actualizado": "2026-12-20T14:33:53.538Z",
    "variantes": {
     "holo": {
-     "tendencia": 0.35,
+     "tendencia": 0.32,
      "bajo": 0.02
     }
    }
   },
   "sm1-30": {
-   "tendencia": 0.15,
+   "tendencia": 0.25,
    "bajo": 0.02,
-   "medio30": 0.31,
-   "actualizado": "2026-12-14T12:23:52.568Z"
+   "medio30": 0.29,
+   "actualizado": "2026-12-20T14:33:53.559Z"
   },
   "sm3-34": {
-   "tendencia": 0.31,
+   "tendencia": 0.37,
    "bajo": 0.02,
-   "medio30": 0.19,
-   "actualizado": "2026-12-14T12:23:52.554Z",
+   "medio30": 0.23,
+   "actualizado": "2026-12-20T14:33:53.575Z",
    "variantes": {
     "normal": {
-     "tendencia": 0.31,
+     "tendencia": 0.37,
      "bajo": 0.02
     },
     "reverse": {
-     "tendencia": 0.31,
+     "tendencia": 0.37,
      "bajo": 0.02
     }
    }
   },
   "sm9-39": {
-   "tendencia": 21.58,
-   "bajo": 9,
-   "medio30": 20.6,
-   "actualizado": "2026-12-14T12:23:52.554Z"
+   "tendencia": 17.23,
+   "bajo": 10,
+   "medio30": 20.41,
+   "actualizado": "2026-12-20T14:33:53.538Z"
   },
   "sm7-44": {
-   "tendencia": 1.75,
+   "tendencia": 1.4,
    "bajo": 0.02,
-   "medio30": 0.92,
-   "actualizado": "2026-12-14T12:23:52.568Z"
+   "medio30": 0.97,
+   "actualizado": "2026-12-20T14:33:53.575Z"
   },
   "sm3-44": {
-   "tendencia": 0.27,
+   "tendencia": 0.29,
    "bajo": 0.02,
-   "medio30": 0.17,
-   "actualizado": "2026-12-14T12:23:52.568Z",
+   "medio30": 0.19,
+   "actualizado": "2026-12-20T14:33:53.533Z",
    "variantes": {
     "normal": {
-     "tendencia": 0.27,
+     "tendencia": 0.29,
      "bajo": 0.02
     },
     "reverse": {
-     "tendencia": 0.27,
+     "tendencia": 0.29,
      "bajo": 0.02
     }
    }
   },
   "sm5-51": {
-   "tendencia": 0.52,
+   "tendencia": 0.51,
    "bajo": 0.02,
-   "medio30": 0.36,
-   "actualizado": "2026-12-14T12:23:52.568Z"
+   "medio30": 0.46,
+   "actualizado": "2026-12-20T14:33:53.575Z"
   },
   "sm10-53": {
    "tendencia": 2.01,
-   "bajo": 0.03,
-   "medio30": 1.01,
-   "actualizado": "2026-12-14T12:23:52.585Z"
+   "bajo": 0.04,
+   "medio30": 0.98,
+   "actualizado": "2026-12-20T14:33:53.538Z"
   },
   "sm12-58": {
    "tendencia": 0.15,
    "bajo": 0.02,
-   "medio30": 0.16,
-   "actualizado": "2026-12-14T12:23:52.575Z"
+   "medio30": 0.17,
+   "actualizado": "2026-12-20T14:33:53.575Z"
   },
   "swsh4-72": {
    "tendencia": 0.11,
    "bajo": 0.02,
-   "medio30": 0.08,
-   "actualizado": "2026-12-14T12:23:52.585Z",
+   "medio30": 0.09,
+   "actualizado": "2026-12-20T14:33:53.532Z",
    "variantes": {
     "normal": {
      "tendencia": 0.11,
@@ -193,71 +193,71 @@
    }
   },
   "swsh12-081": {
-   "tendencia": 0.1,
+   "tendencia": 0.09,
    "bajo": 0.02,
-   "medio30": 0.06,
-   "actualizado": "2026-12-14T12:23:52.568Z",
+   "medio30": 0.07,
+   "actualizado": "2026-12-20T14:33:53.532Z",
    "variantes": {
     "normal": {
-     "tendencia": 0.1,
+     "tendencia": 0.09,
      "bajo": 0.02
     },
     "reverse": {
-     "tendencia": 0.1,
+     "tendencia": 0.09,
      "bajo": 0.02
     }
    }
   },
   "swsh12-083": {
-   "tendencia": 0.04,
+   "tendencia": 0.06,
    "bajo": 0.02,
    "medio30": 0.05,
-   "actualizado": "2026-12-14T12:23:52.562Z",
+   "actualizado": "2026-12-20T14:33:53.559Z",
    "variantes": {
     "normal": {
-     "tendencia": 0.04,
+     "tendencia": 0.06,
      "bajo": 0.02
     },
     "reverse": {
-     "tendencia": 0.04,
+     "tendencia": 0.06,
      "bajo": 0.02
     }
    }
   },
   "swsh1-87": {
-   "tendencia": 0.15,
+   "tendencia": 0.22,
    "bajo": 0.02,
-   "medio30": 0.16,
-   "actualizado": "2026-12-14T12:23:52.554Z"
+   "medio30": 0.18,
+   "actualizado": "2026-12-20T14:33:53.575Z"
   },
   "swsh5-89": {
-   "tendencia": 0.07,
+   "tendencia": 0.04,
    "bajo": 0.02,
-   "medio30": 0.09,
-   "actualizado": "2026-12-14T12:23:52.585Z",
+   "medio30": 0.08,
+   "actualizado": "2026-12-20T14:33:53.575Z",
    "variantes": {
     "normal": {
-     "tendencia": 0.07,
+     "tendencia": 0.04,
      "bajo": 0.02
     },
     "reverse": {
-     "tendencia": 0.07,
+     "tendencia": 0.04,
      "bajo": 0.02
     }
    }
   },
   "swsh3-89": {
-   "tendencia": 0.1,
+   "tendencia": 0.15,
    "bajo": 0.02,
-   "medio30": 0.11,
-   "actualizado": "2026-12-14T12:23:52.587Z",
+   "medio30": 0.12,
+   "actualizado": "2026-12-20T14:33:53.575Z",
    "variantes": {
     "normal": {
-     "tendencia": 0.1,
+     "tendencia": 0.15,
      "bajo": 0.02
     },
     "reverse": {
-     "tendencia": 0.1,
+     "tendencia": 0.15,
      "bajo": 0.02
     }
    }
@@ -265,8 +265,8 @@
   "sv06-091": {
    "tendencia": 0.04,
    "bajo": 0.02,
-   "medio30": 0.04,
-   "actualizado": "2026-12-14T12:23:52.554Z",
+   "medio30": 0.03,
+   "actualizado": "2026-12-20T14:33:53.557Z",
    "variantes": {
     "normal": {
      "tendencia": 0.04,
@@ -279,137 +279,137 @@
    }
   },
   "sm2-94": {
-   "tendencia": 0.15,
+   "tendencia": 0.22,
    "bajo": 0.02,
-   "medio30": 0.15,
-   "actualizado": "2026-12-14T12:23:52.575Z"
+   "medio30": 0.17,
+   "actualizado": "2026-12-20T14:33:53.557Z"
   },
   "sm8-101": {
-   "tendencia": 2.56,
+   "tendencia": 2.26,
    "bajo": 0.02,
-   "medio30": 1.37,
-   "actualizado": "2026-12-14T12:23:52.568Z"
+   "medio30": 1.23,
+   "actualizado": "2026-12-20T14:33:53.538Z"
   },
   "sm7-105": {
-   "tendencia": 7.8,
+   "tendencia": 8.15,
    "bajo": 2,
-   "medio30": 5.75,
-   "actualizado": "2026-12-14T12:23:52.585Z"
+   "medio30": 5.8,
+   "actualizado": "2026-12-20T14:33:53.575Z"
   },
   "swsh12.5-109": {
-   "tendencia": 0.83,
+   "tendencia": 0.79,
    "bajo": 0.02,
-   "medio30": 1.2,
-   "actualizado": "2026-12-14T12:23:52.575Z",
+   "medio30": 1.33,
+   "actualizado": "2026-12-20T14:33:53.575Z",
    "variantes": {
     "normal": {
-     "tendencia": 0.83,
+     "tendencia": 0.79,
      "bajo": 0.02
     },
     "reverse": {
-     "tendencia": 0.83,
+     "tendencia": 0.79,
      "bajo": 0.02
     }
    }
   },
   "swsh8-111": {
-   "tendencia": 0.15,
+   "tendencia": 0.07,
    "bajo": 0.02,
-   "medio30": 0.23,
-   "actualizado": "2026-12-14T12:23:52.575Z",
+   "medio30": 0.2,
+   "actualizado": "2026-12-20T14:33:53.538Z",
    "variantes": {
     "normal": {
-     "tendencia": 0.15,
+     "tendencia": 0.07,
      "bajo": 0.02
     },
     "reverse": {
-     "tendencia": 0.15,
+     "tendencia": 0.07,
      "bajo": 0.02
     }
    }
   },
   "sm8-111": {
-   "tendencia": 2.87,
+   "tendencia": 2.54,
    "bajo": 0.02,
-   "medio30": 1.86,
-   "actualizado": "2026-12-14T12:23:52.568Z"
+   "medio30": 1.93,
+   "actualizado": "2026-12-20T14:33:53.557Z"
   },
   "sm11-112": {
-   "tendencia": 0.71,
+   "tendencia": 0.51,
    "bajo": 0.02,
-   "medio30": 0.43,
-   "actualizado": "2026-12-14T12:23:52.570Z"
+   "medio30": 0.41,
+   "actualizado": "2026-12-20T14:33:53.538Z"
   },
   "sm7-117": {
-   "tendencia": 0.23,
+   "tendencia": 0.19,
    "bajo": 0.02,
-   "medio30": 0.17,
-   "actualizado": "2026-12-14T12:23:52.568Z"
+   "medio30": 0.18,
+   "actualizado": "2026-12-20T14:33:53.532Z"
   },
   "sv09-120": {
-   "tendencia": 1.66,
+   "tendencia": 1.68,
    "bajo": 0.02,
-   "medio30": 1.69,
-   "actualizado": "2026-12-14T12:23:52.562Z",
+   "medio30": 1.76,
+   "actualizado": "2026-12-20T14:33:53.575Z",
    "variantes": {
     "normal": {
-     "tendencia": 1.66,
+     "tendencia": 1.68,
      "bajo": 0.02
     },
     "reverse": {
-     "tendencia": 1.66,
+     "tendencia": 1.68,
      "bajo": 0.02
     }
    }
   },
   "swsh6-121": {
-   "tendencia": 0.07,
+   "tendencia": 0.05,
    "bajo": 0.02,
-   "medio30": 0.07,
-   "actualizado": "2026-12-14T12:23:52.562Z",
+   "medio30": 0.06,
+   "actualizado": "2026-12-20T14:33:53.532Z",
    "variantes": {
     "normal": {
-     "tendencia": 0.07,
+     "tendencia": 0.05,
      "bajo": 0.02
     },
     "reverse": {
-     "tendencia": 0.07,
+     "tendencia": 0.05,
      "bajo": 0.02
     }
    }
   },
   "sm11-143": {
-   "tendencia": 0.33,
+   "tendencia": 0.55,
    "bajo": 0.02,
-   "medio30": 0.48,
-   "actualizado": "2026-12-14T12:23:52.568Z"
+   "medio30": 0.52,
+   "actualizado": "2026-12-20T14:33:53.575Z"
   },
   "sm12-146": {
-   "tendencia": 6.15,
-   "bajo": 3.4,
-   "medio30": 5.43,
-   "actualizado": "2026-12-14T12:23:52.568Z"
+   "tendencia": 6.16,
+   "bajo": 3.25,
+   "medio30": 5.4,
+   "actualizado": "2026-12-20T14:33:53.532Z"
   },
   "sv10.5b-151": {
-   "tendencia": 23.52,
-   "bajo": 9.97,
-   "medio30": 23.88,
-   "actualizado": "2026-12-14T12:23:52.568Z",
+   "tendencia": 17.97,
+   "bajo": 8,
+   "medio30": 25.83,
+   "actualizado": "2026-12-20T14:33:53.533Z",
    "variantes": {
     "holo": {
-     "tendencia": 23.52,
-     "bajo": 9.97
+     "tendencia": 17.97,
+     "bajo": 8
     }
    }
   },
   "swsh12.5gg-GG19": {
-   "tendencia": 8.32,
+   "tendencia": 9.14,
    "bajo": 2.5,
-   "medio30": 8.31,
-   "actualizado": "2026-12-14T12:23:52.568Z",
+   "medio30": 8.45,
+   "actualizado": "2026-12-20T14:33:53.533Z",
    "variantes": {
     "holo": {
-     "tendencia": 8.32,
+     "tendencia": 9.14,
      "bajo": 2.5
     }
    }
